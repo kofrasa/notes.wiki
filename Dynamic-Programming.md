@@ -10,3 +10,4 @@
 Practice Problems
 - [Top 10 interview problems](https://medium.com/@codingfreak/top-10-dynamic-programming-problems-5da486eeb360)
 - [Top 50 practice problems](https://blog.usejournal.com/top-50-dynamic-programming-practice-problems-4208fed71aa3)
+- [Top 20 geekforgeeks](https://www.geeksforgeeks.org/top-20-dynamic-programming-interview-questions/)

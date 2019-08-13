@@ -1,6 +1,3 @@
-## Cloud Computing
-
-## Distributed Systems
 
 ### General
 * [Controlling Distributed Systems](../Controlling-Distributed-Systems)

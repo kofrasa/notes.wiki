@@ -7,3 +7,4 @@ Welcome to the notes wiki!
 * [You Can't Sacrifice Partition Tolerance](https://codahale.com/you-cant-sacrifice-partition-tolerance/)
 * [Kafka](http://notes.stephenholiday.com/Kafka.pdf)
 * [A Fast, Minimal Memory, Consistent Hash Algorithm](https://arxiv.org/pdf/1406.2294.pdf)
+* [Amazon's DynamoDB](https://www.allthingsdistributed.com/2007/10/amazons_dynamo.html)

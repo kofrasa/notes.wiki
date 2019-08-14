@@ -4,7 +4,6 @@
 * [Clojure Made Simple](https://www.youtube.com/watch?v=VSdnJDO-xdg)
 * [Simplifying ETL with Clojure and Datomic](https://www.youtube.com/watch?v=oOON--g1PyU)
 * [REBL](https://www.youtube.com/watch?v=c52QhiXsmyI)
-* [Deconstructing the Database](https://www.youtube.com/watch?v=Cym4TZwTCNU)
 * [Maybe Not](https://www.youtube.com/watch?v=YR5WdGrpoug)
 * [The Value of Values](https://www.youtube.com/watch?v=-6BsiVyC1kM)
 * [Effective Programs - 10 Years of Clojure](https://www.youtube.com/watch?v=2V1FtfBDsLU)
@@ -33,13 +32,17 @@
 
 ### Datomic
 [Day of Datomic Cloud](https://www.youtube.com/playlist?list=PLZdCLR02grLoMy4TXE4DZYIuxs3Q9uc4i)
+* [Deconstructing the Database](https://www.infoq.com/presentations/Deconstructing-Database)
 * [Intro to Datomic](https://www.youtube.com/watch?v=RKcqYZZ9RDY)
 * [Datomic Datalog](https://www.youtube.com/watch?v=bAilFQdaiHk)
+* [The Design of Datomic](https://www.infoq.com/presentations/The-Design-of-Datomic/)
+* [Writing Datomic in Clojure](https://www.infoq.com/presentations/Datomic/)
 * [Day of Datomic Cloud - Session 1](https://www.youtube.com/watch?v=yWdfhQ4_Yfw)
 * [Day of Datomic Cloud - Session 2](https://www.youtube.com/watch?v=ZP-E2IgqKfA)
 * [Day of Datomic Cloud - Session 3](https://www.youtube.com/watch?v=0ozQ5aSPB04)
 * [Day of Datomic Cloud - Session 4](https://www.youtube.com/watch?v=qplsC2Q2xBA)
 * [Day of Datomic Cloud - Session 5](https://www.youtube.com/watch?v=p-C_xaKhOHg)
+* [Real-World Datomic: An Experience Report](https://www.infoq.com/presentations/datomic-use-case/)
 
 ### Other
 * [Datascript](https://github.com/tonsky/datascript)

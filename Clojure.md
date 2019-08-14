@@ -13,6 +13,13 @@
 ### Concurrency
 * [Clojure Concurrency](https://www.youtube.com/watch?v=nDAfZK8m5_8)
 
+### Core Async
+* [core.async: Introduction](https://www.infoq.com/presentations/clojure-core-async/)
+* [core.async: Concurrency Without Callbacks](https://www.infoq.com/presentations/core-async/)
+* [core.async: Library](https://www.infoq.com/presentations/clojure-library-core-async/)
+* [Core.Async in Use](https://www.youtube.com/watch?v=096pIlA3GDo)
+* [Concurrency Options on the JVM](https://www.infoq.com/presentations/concurrency-tools-jvm/)
+
 ### Transducers
 * [Transducers](https://www.youtube.com/watch?v=6mTbuzafcII)
 * [Inside Transducers](https://www.youtube.com/watch?v=4KqUvG8HPYo)

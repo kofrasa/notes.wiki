@@ -31,17 +31,12 @@
 * [Clojure spec Screencast: Customizing Generators](https://www.youtube.com/watch?v=WoFkhE92fqc)
 
 ### Datomic
-[Day of Datomic Cloud](https://www.youtube.com/playlist?list=PLZdCLR02grLoMy4TXE4DZYIuxs3Q9uc4i)
 * [Deconstructing the Database](https://www.infoq.com/presentations/Deconstructing-Database)
 * [Intro to Datomic](https://www.youtube.com/watch?v=RKcqYZZ9RDY)
 * [Datomic Datalog](https://www.youtube.com/watch?v=bAilFQdaiHk)
 * [The Design of Datomic](https://www.infoq.com/presentations/The-Design-of-Datomic/)
 * [Writing Datomic in Clojure](https://www.infoq.com/presentations/Datomic/)
-* [Day of Datomic Cloud - Session 1](https://www.youtube.com/watch?v=yWdfhQ4_Yfw)
-* [Day of Datomic Cloud - Session 2](https://www.youtube.com/watch?v=ZP-E2IgqKfA)
-* [Day of Datomic Cloud - Session 3](https://www.youtube.com/watch?v=0ozQ5aSPB04)
-* [Day of Datomic Cloud - Session 4](https://www.youtube.com/watch?v=qplsC2Q2xBA)
-* [Day of Datomic Cloud - Session 5](https://www.youtube.com/watch?v=p-C_xaKhOHg)
+* [Day of Datomic Cloud](https://www.youtube.com/playlist?list=PLZdCLR02grLoMy4TXE4DZYIuxs3Q9uc4i)
 * [Real-World Datomic: An Experience Report](https://www.infoq.com/presentations/datomic-use-case/)
 
 ### Other

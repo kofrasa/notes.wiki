@@ -1,0 +1,1 @@
+https://www.2uo.de/myths-about-urandom

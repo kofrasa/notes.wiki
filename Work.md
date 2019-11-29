@@ -6,7 +6,8 @@
 
 ### Rancard Solutions
 * Music Fingerprinting 
-* Mobile Value Added Services
-* Voiceapp Platform
+* [Voiceapp Platform](https://www.rancard.com/voice-apps/)
+* [Payapp](https://www.rancard.com/payapp/)
 * USSD application
-* Service Integration with mobile networks
+* [Social Recommendations](https://www.rancard.com/rendezvous/)
+* [Service Integration with mobile networks](https://www.rancard.com/mobile-cloud-sdp/)

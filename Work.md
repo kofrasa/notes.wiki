@@ -4,5 +4,9 @@
 * [Nitro Instances](https://aws.amazon.com/ec2/nitro/)
 * Core internal EC2 components
 
-### Rancard
+### Rancard Solutions
 * Music Fingerprinting 
+* Mobile Value Added Services
+* Voiceapp Platform
+* USSD application
+* Service Integration with mobile networks

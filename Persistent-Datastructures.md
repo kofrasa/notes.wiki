@@ -34,18 +34,19 @@
 
 ### Partial Persistence
 
-Any pointer machine datastructure with `<= p = O(1)` pointers to any node can be made partially persistent with `O(1)` amortized factor overhead with `+ O(1)` change/space.
+Any pointer machine DS with `<= p = O(1)` pointers to any node can be made partially persistent with `O(1)` amortized factor overhead with `+ O(1)` change/space.
 
-structure for pointer maching:
+structure for pointer machine:
 ```go
-type Node struct {
-  fields: map[string][]interface{}
-  modifications: []Mod
+// PNode is a persistent node
+type PNode struct {
+  fields: map[string]*PNode
+  modifications: []PEntry // twice the size of fields
 }
 
-// modification (version, field, value)
-struct Mod {
-  version: *time.Time
+// PEntry represents persistent modification (version, field, value)
+struct PEntry {
+  version: int64 //could also be pointer to root node to address root node overflows
   field: string
   value: interface{}
 }
@@ -53,8 +54,8 @@ struct Mod {
 ```
 
 Proof:
-1. Store back pointers for latest version of datastructure. Takes _"p"_ space
-2. Store modifications to fields of datastructure. Takes _"2p"_ space
+1. Store back pointers for latest version of DS. Takes _"p"_ space
+2. Store modifications to fields of DS. Takes _"2p"_ space
 
 Updating datastructure:
 
@@ -62,4 +63,6 @@ Updating datastructure:
 if node is not full: 
   add new modification
 else:
-  1. create a new node with all modifications applied.
+  1. make new node with all modifications applied.
+  2. update back pointers of node -> node'
+  3. recursively update pointers

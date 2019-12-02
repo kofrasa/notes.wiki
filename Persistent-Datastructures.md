@@ -39,9 +39,8 @@ Any pointer machine datastructure with `<= p = O(1)` pointers to any node can be
 structure for pointer maching:
 ```go
 type Node struct {
-  fields: [10]string
-  parents: [10]interface{}
-  mods: [20]Mod
+  fields: map[string][]interface{}
+  modifications: []Mod
 }
 
 // modification (version, field, value)

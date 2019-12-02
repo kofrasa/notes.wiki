@@ -41,12 +41,12 @@ structure for pointer machine:
 // PNode is a persistent node
 type PNode struct {
   fields: map[string]*PNode
-  modifications: []PEntry // twice the size of fields
+  entries: []PEntry // twice the size of fields
 }
 
 // PEntry represents persistent modification (version, field, value)
 struct PEntry {
-  version: int64 //could also be pointer to root node to address root node overflows
+  version: int64 //could be timestamp or tuple with pointer to root node to address root node overflows
   field: string
   value: interface{}
 }

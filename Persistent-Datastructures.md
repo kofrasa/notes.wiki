@@ -36,6 +36,31 @@
 
 Any pointer machine datastructure with `<= p = O(1)` pointers to any node can be made partially persistent with `O(1)` amortized factor overhead with `+ O(1)` change/space.
 
+structure for pointer maching:
+```go
+type Node struct {
+  fields: [10]string
+  parents: [10]interface{}
+  mods: [20]Mod
+}
+
+// modification (version, field, value)
+struct Mod {
+  version: *time.Time
+  field: string
+  value: interface{}
+}
+
+```
+
 Proof:
-1. Store back pointers for latest version of datastructure
-2. Store modifications to fields of datastructure
+1. Store back pointers for latest version of datastructure. Takes _"p"_ space
+2. Store modifications to fields of datastructure. Takes _"2p"_ space
+
+Updating datastructure:
+
+```
+if node is not full: 
+  add new modification
+else:
+  1. create a new node with all modifications applied.

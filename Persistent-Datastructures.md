@@ -31,3 +31,11 @@
 * **Functional persistence**
   * Never modify nodes
   * Only make new nodes
+
+### Partial Persistence
+
+Any pointer machine datastructure with `<= p = O(1)` pointers to any node can be made partially persistent with `O(1)` amortized factor overhead with `+ O(1)` change/space.
+
+Proof:
+1. Store back pointers for latest version of datastructure
+2. Store modifications to fields of datastructure

@@ -40,13 +40,13 @@ structure for pointer machine:
 ```go
 // PNode is a persistent node
 type PNode struct {
-  fields: map[string]*PNode
-  entries: []PEntry // twice the size of fields
+  fields: map[string]*PNode // field name points parent node
+  entries: [32]PEntry // some constant number of modifications
 }
 
 // PEntry represents persistent modification (version, field, value)
 struct PEntry {
-  version: int64 //could be timestamp or tuple with pointer to root node to address root node overflows
+  version: int64 // timestamp or tuple with pointer to root node to address root node overflows
   field: string
   value: interface{}
 }

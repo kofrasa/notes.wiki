@@ -26,9 +26,9 @@ Link: https://www.youtube.com/watch?v=O8xLxNje30M
 ### 7. Avoid Cold Starts and Cold Caches
 - Caches are bi-modal systems. Super fast when they have entries, and slow when they are empty
 - A thundering herd hitting a cold cache can prevent it from ever getting warm
-- Rety storms often need to be moderated by throttles
+- Retry storms often need to be moderated by throttles
 - Work out if you really need a cache at all
-- Prewarm caches before accepting requests
+- Pre-warm caches before accepting requests
 - Consider serving stale entries when backends are unavailable
 ### 8. Throttles
 - Throttles and rate-limits are often needed to moderate problem requestors and to dampen fluctuating systems

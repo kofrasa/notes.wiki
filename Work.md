@@ -7,6 +7,14 @@
 ### AWS (EC2)
 * [Attach IAM Role to Instance](https://aws.amazon.com/blogs/security/new-attach-an-aws-iam-role-to-an-existing-amazon-ec2-instance-by-using-the-aws-cli/)
 * [IMDSv2](https://aws.amazon.com/blogs/security/defense-in-depth-open-firewalls-reverse-proxies-ssrf-vulnerabilities-ec2-instance-metadata-service/)
+  * Customer Reactions
+    * https://www.reddit.com/r/aws/comments/dysfxw/ec2_instance_metadata_service_imdsv2_is_available/
+    * https://twitter.com/__steele/status/1196899765608337409
+    * https://twitter.com/__steele/status/1196924067221131264
+    * https://twitter.com/Voulnet/status/1196929789719982080
+    * https://twitter.com/MilindPurswani/status/1196996058695397376
+    * https://twitter.com/alech/status/1196923375463141376
+    * https://twitter.com/liamosaur/status/1197016060706189312
 * [Nitro Instances](https://aws.amazon.com/ec2/nitro/)
 * DM, DT, DW, RCEv2, DBAT->BATS, IMDSv2
 

@@ -16,7 +16,8 @@
     * https://twitter.com/alech/status/1196923375463141376
     * https://twitter.com/liamosaur/status/1197016060706189312
 * [Nitro Instances](https://aws.amazon.com/ec2/nitro/)
-* DM, DT, DW, RCEv2, DBAT->BATS, IMDSv2
+* [High-memory instances](https://aws.amazon.com/blogs/aws/ec2-high-memory-update-new-18-tb-and-24-tb-instances/)
+* Services: RCM, CM, DM, DT, DW, RCEv2, DBAT->BATS, IMDSv2
 
 ### Rancard Solutions
 * Music Fingerprinting 

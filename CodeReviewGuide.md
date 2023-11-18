@@ -9,7 +9,7 @@ A code review should focus on solving a very specific problem. Completing a task
 
 Below are recommendations to follow when working on a task.
 
-## CR Recommendations
+## Recommendations
 ### Use [ConventionalCommit](https://www.conventionalcommits.org/) specification for commit messages
 The spec follows a well known pattern used across many software teams that supports both humans and automation tools to quickly digest a commit log.
 

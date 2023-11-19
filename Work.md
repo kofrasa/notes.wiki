@@ -1,8 +1,15 @@
-### AWS (Kumo ITS)
-* Remote Identity Verification (RIV)
-* Support Appointments Tool (SAT)
-* IT Support Connect
-* FirstAid
+### Amazon (ITS)
+* Products/Services
+  * Remote Identity Verification (RIV)
+  * Support Appointments Tool (SAT)
+  * IT Support Connect
+  * FirstAid Website
+  * Notification Management Console
+  * Bomgar
+* Engineering Management
+  * Managed 2 teams with 16 reports.
+  * Promoted 2 engineers
+  * Performed performance reviews
 
 ### AWS (EC2)
 * [Attach IAM Role to Instance](https://aws.amazon.com/blogs/security/new-attach-an-aws-iam-role-to-an-existing-amazon-ec2-instance-by-using-the-aws-cli/)

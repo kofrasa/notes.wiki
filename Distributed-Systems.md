@@ -1,3 +1,6 @@
+## Video Lectures
+* [Martin Kelppmann](https://www.youtube.com/watch?v=UEAMfLPZZhE&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB)
+* [Distributed Systems Course](https://www.youtube.com/watch?v=7VbL89mKK3M&list=PLOE1GTZ5ouRPbpTnrZ3Wqjamfwn_Q5Y9A)
 
 ## General
 * [Distributed Systems Reading Group](https://dsrg.pdos.csail.mit.edu/)

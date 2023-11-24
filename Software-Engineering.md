@@ -1,3 +1,5 @@
+### Algorithms
+https://cs.neea.dev/algorithms/
 
 ### InfoQ
 * [Deconstructing the Database](https://www.infoq.com/presentations/Deconstructing-Database/)

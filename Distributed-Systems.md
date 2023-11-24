@@ -26,3 +26,4 @@ Throughput Cloud-Native Relational Databases](https://www.allthingsdistributed.c
 * [Chain replication: how to build an effective KV-storage Part 1](https://medium.com/coinmonks/chain-replication-how-to-build-an-effective-kv-storage-part-1-2-b0ce10d5afc3)
 * [Chain replication: how to build an effective KV-storage Part 2](https://medium.com/coinmonks/chain-replication-how-to-build-an-effective-kv-storage-part-2-2-6c55eb9c63fd)
 * [Chain Replication for Supporting High Throughput and Availability](https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/renesse/renesse.pdf)
+* [Key-Value Store Using Chain Replication](https://www.scs.stanford.edu/20sp-cs244b/projects/Key-Value%20Store%20Using%20Chain%20Replication.pdf)

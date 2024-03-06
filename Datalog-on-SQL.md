@@ -10,7 +10,7 @@ A Datomic enabled data-model on top of a SQL database. The idea is to experiment
 
 ## SQL Schema Design
 
-### tbl_attributes_meta
+### tbl_attributes
 Store details about all attributes in the database. This table will be append-only and should be safely cacheable.
 
 - attr_id: primary key (maybe auto-generated)
@@ -22,8 +22,14 @@ Store details about all attributes in the database. This table will be append-on
 Stores data about all entities in the database by auto assigning and entity ID for each unique entity value. Actual values will be stored as transit encoded message pack blobs.
 
 - entity_id
-- entity_value (BLOB - transit-encoded_msgpack)
-- entity_update_usec: timestamp of last update to entity.
+- entity_value
+- txn_id
+
+### tbl_entity_hash_<type>
+There will be unique table for each entity data-type for fast lookup by value
+- entity_hash
+- entity_id
+
 
 ### tbl_values
 Stores 
@@ -43,6 +49,10 @@ Stores the full EAV datom and the transaction that added the entry.
 - datom_op (boolean for added or removed)
 - datom_usec (micro-seconds)
 
+### tbl_transaction
+- txn_id
+- txn_usec
+- txn_data 
 
 ## Handling Writes
 - Perform all writes in a database transaction.

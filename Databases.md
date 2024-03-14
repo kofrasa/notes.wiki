@@ -1,3 +1,5 @@
+## Channels
+* [CMUDatabaseGroup](https://www.youtube.com/@CMUDatabaseGroup)
 
 ## Database Talks from CMU
 * https://db.cs.cmu.edu/seminar2014 - SEVEN DATABASES IN SEVEN WEEKS

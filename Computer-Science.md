@@ -7,7 +7,7 @@
 # Databases
 * [CMUDatabaseGroup](https://www.youtube.com/@CMUDatabaseGroup)
 * https://db.cs.cmu.edu/seminar2014 - SEVEN DATABASES IN SEVEN WEEKS
-* https://db.cs.cmu.edu/seminar2015 - THE DATABASEOLOGY LECTURES
+* https://db.cs.cmu.edu/seminar2015 - THE DATABASEOLOGY LECTURES (_focus on embedded storage engines_)
 * https://db.cs.cmu.edu/seminar2017 - TIME SERIES DATABASE LECTURES
 * https://db.cs.cmu.edu/seminar2018 - HARDWARE ACCELERATED DATABASE LECTURES
 * https://db.cs.cmu.edu/seminar2020 - QUARANTINE DATABASE TECH TALKS

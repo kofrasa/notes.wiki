@@ -1,7 +1,6 @@
 ## Videos
 * [Martin Kleppmann: Distributed Systems](https://www.youtube.com/watch?v=UEAMfLPZZhE&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB)
 * [Distributed Systems Course](https://www.youtube.com/watch?v=7VbL89mKK3M&list=PLOE1GTZ5ouRPbpTnrZ3Wqjamfwn_Q5Y9A)
-* [Practical Load Balancing with Consistent Hashing](https://www.youtube.com/watch?v=jk6oiBJxcaA)
 
 ## General
 * [Distributed Systems Reading Group](https://dsrg.pdos.csail.mit.edu/)
@@ -32,3 +31,6 @@ Throughput Cloud-Native Relational Databases](https://www.allthingsdistributed.c
 * [Chain replication: how to build an effective KV-storage Part 2](https://medium.com/coinmonks/chain-replication-how-to-build-an-effective-kv-storage-part-2-2-6c55eb9c63fd)
 * [Chain Replication for Supporting High Throughput and Availability](https://www.usenix.org/legacy/publications/library/proceedings/osdi04/tech/full_papers/renesse/renesse.pdf)
 * [Key-Value Store Using Chain Replication](https://www.scs.stanford.edu/20sp-cs244b/projects/Key-Value%20Store%20Using%20Chain%20Replication.pdf)
+
+## Load Balancing
+* [Practical Load Balancing with Consistent Hashing](https://www.youtube.com/watch?v=jk6oiBJxcaA)

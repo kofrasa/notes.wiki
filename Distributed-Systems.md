@@ -1,6 +1,7 @@
-## Video Lectures
+## Videos
 * [Martin Kleppmann: Distributed Systems](https://www.youtube.com/watch?v=UEAMfLPZZhE&list=PLeKd45zvjcDFUEv_ohr_HdUFe97RItdiB)
 * [Distributed Systems Course](https://www.youtube.com/watch?v=7VbL89mKK3M&list=PLOE1GTZ5ouRPbpTnrZ3Wqjamfwn_Q5Y9A)
+* [Practical Load Balancing with Consistent Hashing](https://www.youtube.com/watch?v=jk6oiBJxcaA)
 
 ## General
 * [Distributed Systems Reading Group](https://dsrg.pdos.csail.mit.edu/)

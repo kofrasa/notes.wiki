@@ -1,5 +1,8 @@
+## Libraries
+### Data Validation
+* [High-performance data-driven data specification library for Clojure/Script](https://github.com/metosin/malli)
 ## Talks
-* [CLojureTV](https://www.youtube.com/channel/UCaLlzGqiPE2QRj6sSOawJRg)
+* [ClojureTV](https://www.youtube.com/channel/UCaLlzGqiPE2QRj6sSOawJRg)
 * [Simplifying ETL with Clojure and Datomic](https://www.youtube.com/watch?v=oOON--g1PyU)
 * [REBL](https://www.youtube.com/watch?v=c52QhiXsmyI)
 * [Maybe Not](https://www.youtube.com/watch?v=YR5WdGrpoug)

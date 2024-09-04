@@ -1,7 +1,7 @@
 ### Encoding Variable Length Integers
 Source: [SQLite Lecture](https://www.youtube.com/watch?v=gpxnbly9bz4&list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&index=4)
 
-Determine integer size by first byte to enable comparing encoded values directly.
+Determine integer size by first byte. This enables comparing encoded values by first byte for range.
 
 |A0 | Value|
 |---|:-----|

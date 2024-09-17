@@ -12,3 +12,4 @@
 |[SparkJava](http://sparkjava.com/)|[Modern Java Web framework](http://mvnrepository.com/artifact/com.sparkjava)
 |[Sql2o](http://www.sql2o.org/download/)|[Easy database query library](http://mvnrepository.com/artifact/org.sql2o)
 |[Type Parser](https://github.com/drapostolos/type-parser)|[Parse strings to any type](http://mvnrepository.com/artifact/com.github.drapostolos/type-parser) 
+|[Jsoup](https://github.com/jhy/jsoup)|[HTML/XML document processing](https://jsoup.org/)|

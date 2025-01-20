@@ -46,3 +46,7 @@
 | [vowpal-wabbit](https://github.com/VowpalWabbit/vowpal_wabbit/wiki) | Fast out-of-core machine learning system |
 | [XGBoost](https://xgboost.readthedocs.io/en/latest/) | XGBoost is an optimized distributed gradient boosting library designed to be highly efficient, flexible and portable |
 | [Keras](https://github.com/keras-team/keras/) | High-level neural networks API for Deep Learning library |
+
+### NLP
+- [Spacy](https://spacy.io/)
+- [NLTK](https://pypi.org/project/nltk/)

@@ -1,9 +1,9 @@
 ### Encoding Variable Length Integers
 Source: [SQLite Lecture](https://youtu.be/gpxnbly9bz4?list=PLSE8ODhjZXjakeQR57ZdN5slUu2oPUr1Y&t=2373)
 
-Determine integer size by first byte. This enables comparing encoded values by first byte for range.
+Determine integer size by first byte. This enables comparing encoded values by first byte for range. `memcmp()` sorts in numeric order.
 
-|Prefix | Value|
+|A0 | Value|
 |---|:-----|
 |0-240| A0 |
 |241-248|240 + 256*(A0 - 240) + A1|

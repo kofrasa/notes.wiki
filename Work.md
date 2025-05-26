@@ -5,10 +5,10 @@
   * IT Support Connect
   * FirstAid Website
   * Notification Management Console
-  * Bomgar
+  * Beyond Trust Remote Software
 * Engineering Management
   * Managed 2 teams with 16 reports.
-  * Promoted 2 engineers
+  * Promoted 7 engineers across two-levels
   * Performed performance reviews
 
 ### AWS (EC2)

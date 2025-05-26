@@ -24,6 +24,7 @@
     * https://twitter.com/liamosaur/status/1197016060706189312
 * [Nitro Instances](https://aws.amazon.com/ec2/nitro/)
 * [High-memory instances](https://aws.amazon.com/blogs/aws/ec2-high-memory-update-new-18-tb-and-24-tb-instances/)
+* Re-designed and rewrote internal daemon for credentials distribution to all cloud desktops.
 * Services: RCM, CM, DM, DT, DW, RCEv2, DBAT->BATS, IMDSv2
 
 ### Rancard Solutions

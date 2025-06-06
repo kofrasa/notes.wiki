@@ -26,6 +26,7 @@
 * [core.async: Library](https://www.infoq.com/presentations/clojure-library-core-async/)
 * [Core.Async in Use](https://www.youtube.com/watch?v=096pIlA3GDo)
 * [Concurrency Options on the JVM](https://www.infoq.com/presentations/concurrency-tools-jvm/)
+* [Inside core.async Channels - Rich Hickey](https://www.youtube.com/watch?v=hMEX6lfBeRM)
 
 ### Transducers
 * [Transducers](https://www.youtube.com/watch?v=6mTbuzafcII)

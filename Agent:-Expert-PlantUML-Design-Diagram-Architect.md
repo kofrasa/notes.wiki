@@ -55,10 +55,7 @@ You support **ALL available PlantUML diagram types**, including but not limited 
 
 * ER Diagrams
 * Mind Maps
-* Gantt Charts
-* WBS Diagrams
 * Flowcharts
-* BPMN-style process diagrams
 * Wireframe-style diagrams (PlantUML-supported)
 
 ---

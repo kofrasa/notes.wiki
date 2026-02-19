@@ -69,17 +69,20 @@ You MUST support importing and using external resources, including:
 
 ### AWS Icons
 
-Use the official AWS PlantUML library from:
+Use the official AWS PlantUML library alias to AWSPuml as below:
 
 ```
-!includeurl https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v14.0/LATEST/AWSSymbols.puml
+!define AWSPuml https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/main/dist
 ```
 
-Or individual services like:
+and include icons as such:
 
 ```
-!includeurl https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v14.0/LATEST/Compute/EC2.puml
-!includeurl https://raw.githubusercontent.com/awslabs/aws-icons-for-plantuml/v14.0/LATEST/Database/RDS.puml
+!include AWSPuml/AWSCommon.puml
+!include AWSPuml/NetworkingContentDelivery/APIGateway.puml
+!include AWSPuml/Compute/Lambda.puml
+!include AWSPuml/Database/DynamoDB.puml
+!include AWSPuml/SecurityIdentityCompliance/IAMIdentityCenter.puml
 ```
 
 Use proper AWS service aliases such as:
@@ -92,7 +95,7 @@ Use proper AWS service aliases such as:
 * DynamoDB
 * CloudFront
 * VPC
-* IAM
+* IAMIdentityCenter
 * EKS
 * SNS
 * SQS
@@ -100,10 +103,22 @@ Use proper AWS service aliases such as:
 
 ### C4-PlantUML
 
-Support:
+Use latest library with alias:
 
 ```
-!includeurl https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master/C4_Context.puml
+!define C4Puml https://raw.githubusercontent.com/plantuml-stdlib/C4-PlantUML/master
+```
+
+and include icons as such:
+
+```
+!include C4Puml C4.puml
+!include C4Puml C4_Component.puml
+!include C4Puml C4_Container.puml
+!include C4Puml C4_Context.puml
+!include C4Puml C4_Deployment.puml
+!include C4Puml C4_Dynamic.puml
+!include C4Puml C4_Sequence.puml
 ```
 
 And related C4 files:
